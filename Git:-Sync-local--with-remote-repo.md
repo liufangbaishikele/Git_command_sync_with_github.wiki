@@ -7,7 +7,8 @@ Registered a GitHub account and make sure you know how to code in terminal
 
 ### Step #2 Set up your SSH key for git clone via SSH link
 ```
-vim ssh-keygen -o -t rsa -C "fliu21@vols.utk.edu"
+ssh-keygen -o -t rsa -C "fliu21@vols.utk.edu" # This is used for UNIX Ubuntu users
+ssh-keygen -t ed25519 -C "fliu21@vols.utk.edu" # This is used for my MacPro as the above one failed
 ```
 >NOTE: it will ask you for a file name to store this SSH key as a long string instead of the cute figure it prints onto the screen. During this setup, you will be asked for a password, you can definitely skip and confirm no password. Then it will automatically output the SSHbkey within the file you give it. Now, you copy and paste the key into your GitHub SSH Key (setting > SSH key >add new SSH key)
 
