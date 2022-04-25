@@ -57,9 +57,30 @@ mv README.sh README.md
 git add .
 git commit -m 'update files'
 git push origin main
+```
+
+> /////// Alternatively, we can locally generate a repo and git push to remote repo /////////
+
+#### create a new repo locally
+
+```
+echo "# Git_command_sync_with_github" >> README.md
+git init
+git add README.md
+git commit -m "init commit"
+git branch -M main
+git remote add origin git@github.com:liufangbaishikele/Git_command_sync_with_github.git
+git push -u origin main
 
 ```
 
+#### Git push an existing repository from the command line
+
+```
+git remote add origin git@github.com:liufangbaishikele/Git_command_sync_with_github.git
+git branch -M main
+git push -u origin main
+```
 
 
 
